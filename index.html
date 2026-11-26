@@ -4,250 +4,246 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Fur &amp; Floral</title>
+<meta name="description" content="Fur & Floral — handcrafted bouquets inspired by warmth and quiet happiness. Auckland florist for bouquets, weddings and events.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Nanum+Myeongjo:wght@400;700&family=Gowun+Dodum&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600&family=Nanum+Myeongjo:wght@400;700&family=Gowun+Dodum&display=swap" rel="stylesheet">
 <style>
-/* VOICE: tender, soft, a little playful — a Seoul flower studio with cats asleep on the counter
-   IDEA: a wrapped bouquet seen through a dreamy, out-of-focus window; the cats are the shop staff
-   PICTURE: blurred blush/peach/lilac bloom light behind a hand-drawn bouquet and a sitting cat
-   COLOUR and TYPE: blush ground, rose accent, lilac support, sage leaves; Gowun Batang + Gowun Dodum
-   LAYOUT: airy single column, small Korean sub-labels, rounded cards, everything centred and quiet */
+/* VOICE: premium, gentle, romantic — a Seoul boutique florist, following the Canva layout
+   IDEA: a rose-filled shop window; pink blurred blooms frame the top and the bottom of the page
+   PICTURE: hero with roses and a cat on the right; product photos in soft framed collection panels
+   COLOUR and TYPE: white and blush, dusty-rose accent, mauve ink; Cormorant Garamond logo, Nanum Myeongjo titles, Gowun Dodum body
+   LAYOUT: header / hero / three service cards / four collection panels / four info cards / rose banner / footer */
 :root{color-scheme:light dark;
---bg:light-dark(#fff7f5,#1f1719);--card:light-dark(#ffffff,#2a2023);--ink:light-dark(#3b2a2f,#f6e8ec);
---soft:light-dark(#8a7176,#c9b0b6);--rose:light-dark(#e07f98,#f19ab0);--rose2:light-dark(#fbe1e7,#3a262c);
---lilac:light-dark(#c8b5e6,#8f7bb4);--peach:light-dark(#ffd9c7,#7a4e44);--sage:light-dark(#9ab896,#6f8f6b);
---line:light-dark(#f1dde1,#3b2c31)}
+--bg:light-dark(#fffafa,#1f1719);--card:light-dark(#ffffff,#2a2023);--ink:light-dark(#4a2f38,#f6e8ec);
+--soft:light-dark(#8d7279,#c9b0b6);--rose:light-dark(#d9798f,#f19ab0);--rose2:light-dark(#fbe8ec,#3a262c);
+--blush:light-dark(#fdf1f3,#2a1d21);--line:light-dark(#f2dde2,#3e2d33)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:72px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Gowun Dodum",system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:"Nanum Myeongjo",Georgia,serif;font-weight:400;letter-spacing:-.01em;line-height:1.15;text-wrap:balance;margin:0}
-h2{font-size:clamp(28px,4vw,40px)}h3{font-size:19px}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Gowun Dodum",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Nanum Myeongjo",Georgia,serif;font-weight:400;line-height:1.15;text-wrap:balance;margin:0}
+h2{font-size:clamp(26px,3.4vw,38px)}h3{font-size:18px}
 a{color:inherit}
-.band{padding:clamp(40px,6vw,88px) max(5vw,16px);position:relative}
-.wrap{max-width:1180px;margin:0 auto}
-.kr{display:flex;align-items:center;gap:10px;font-size:13px;color:var(--rose);letter-spacing:.06em;margin-bottom:14px}.kr::before{content:"";width:28px;height:1px;background:currentColor;opacity:.6}
-.lead{color:var(--soft);max-width:56ch}
-.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 26px;letter-spacing:.03em;border-radius:999px;border:1px solid var(--rose);background:var(--rose);color:#fff;text-decoration:none;font:inherit;font-size:15px;cursor:pointer;transition:transform .2s}
-.btn:hover{transform:translateY(-2px)}.btn.ghost{background:transparent;color:var(--ink);border-color:var(--line)}
-.btn:focus-visible,a:focus-visible,button:focus-visible{outline:2px solid var(--rose);outline-offset:3px}
-/* blur blooms */
-.blooms{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:0}
-.blooms i{position:absolute;border-radius:50%;filter:blur(46px);opacity:.75}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(4vw,16px)}
+.kr{display:block;font-size:13px;color:var(--rose);margin-bottom:6px;letter-spacing:.05em}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 24px;border-radius:999px;border:1px solid var(--rose);background:var(--rose);color:#fff;text-decoration:none;font:inherit;font-size:15px;cursor:pointer;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 20px -10px var(--rose)}
+.btn.ghost{background:var(--card);color:var(--rose)}
+.btn.sm{min-height:36px;padding:0 14px;font-size:13px}
+a:focus-visible,button:focus-visible{outline:2px solid var(--rose);outline-offset:3px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:22px;box-shadow:0 14px 40px -30px rgba(170,80,110,.5)}
+/* photo slots: illustration underneath, real photo on top if images/... exists */
+.ph{position:relative;overflow:hidden;background:radial-gradient(circle at 30% 25%,#ffe1d4,transparent 60%),radial-gradient(circle at 75% 75%,#f6cbd6,transparent 60%),var(--rose2);display:grid;place-items:center}
+.ph>svg{width:84%;height:84%}
+.ph>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+/* blurred rose fields */
+.roses{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+.roses i{position:absolute;border-radius:50%;filter:blur(36px);opacity:.8}
 /* header */
-header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
-.nav{max-width:1180px;margin:0 auto;display:flex;align-items:center;gap:20px;padding:10px max(5vw,16px);flex-wrap:wrap}
-.logo{font-family:"Nanum Myeongjo",serif;font-weight:700;font-size:19px;letter-spacing:.12em;text-decoration:none;display:flex;align-items:center;gap:8px;margin-right:auto}
-.logo svg{width:30px;height:30px}
-.nav nav{display:flex;gap:4px;flex-wrap:wrap}
-.nav nav a,.icon{text-decoration:none;font-size:15px;padding:10px 12px;border-radius:999px}
+header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 85%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:16px;min-height:64px;flex-wrap:wrap}
+.logo{font-family:"Cormorant Garamond",serif;font-weight:300;font-size:26px;letter-spacing:.14em;text-decoration:none;color:var(--rose);white-space:nowrap}
+.nav nav{display:flex;gap:2px;margin:0 auto;flex-wrap:wrap}
+.nav nav a,.icon{text-decoration:none;font-size:15px;padding:10px 14px;border-radius:999px}
 .nav nav a:hover,.icon:hover{background:var(--rose2)}
-.icon{display:inline-flex;align-items:center;gap:6px}.icon svg{width:20px;height:20px}
+.icons{display:flex}.icon{display:inline-flex;align-items:center;gap:6px}.icon svg{width:20px;height:20px}
 /* hero */
-.hero{min-height:min(88vh,760px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);align-items:center;gap:32px}
-.hero>*{position:relative;z-index:1}
-.hero h1{font-size:clamp(40px,6vw,62px);margin:6px 0 18px}
-.hero .lead{font-size:17px;margin-bottom:28px}
-.cta{display:flex;gap:12px;flex-wrap:wrap}
-.stage{position:relative;aspect-ratio:1/1;max-width:560px;width:100%;justify-self:center}
-.stage svg{width:100%;height:100%}
-.note{position:absolute;left:4%;bottom:10%;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:10px 14px;font-size:14px;box-shadow:0 10px 30px -14px rgba(160,80,100,.4)}
+.hero{position:relative;background:linear-gradient(100deg,var(--bg) 30%,var(--blush) 60%,#f8d7df);overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);align-items:center;min-height:min(78vh,620px);gap:24px}
+.hero .txt{position:relative;z-index:2;padding:48px 0}
+.hero h1{font-size:clamp(36px,5vw,58px);margin-bottom:22px}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap}
+.pin{display:flex;align-items:center;gap:8px;margin-top:22px;color:var(--soft);font-size:14px}
+.scene{position:relative;align-self:stretch;min-height:380px}
+.scene>svg{position:absolute;inset:0;width:100%;height:100%;-webkit-mask-image:linear-gradient(90deg,transparent,#000 25%);mask-image:linear-gradient(90deg,transparent,#000 25%)}
+.scene>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;-webkit-mask-image:linear-gradient(90deg,transparent,#000 22%);mask-image:linear-gradient(90deg,transparent,#000 22%)}
 /* services */
-.svc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:32px}
-.svc article{background:var(--card);border:1px solid var(--line);border-radius:4px 40px 4px 40px;padding:26px;display:flex;flex-direction:column;gap:10px}
-.svc svg{width:64px;height:64px}
-.svc p{color:var(--soft);margin:0;flex:1}
-.svc a,.svc span.soon{font-size:15px;color:var(--rose);text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
-.svc span.soon{color:var(--soft)}
+.svc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:-34px;position:relative;z-index:3}
+.svc article{display:flex;gap:18px;align-items:center;padding:20px 22px}
+.svc .ic{flex:none;width:76px;height:76px;border-radius:50%;background:var(--rose2);display:grid;place-items:center}
+.svc .ic svg{width:44px;height:44px}
+.svc p{margin:2px 0 4px;color:var(--soft);font-size:14px;line-height:1.5}
+.svc a,.svc .soon{font-size:14px;color:var(--rose);text-decoration:none;display:inline-flex;min-height:32px;align-items:center}
+.svc .soon{color:var(--soft)}
 /* shop */
-.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:26px 0}
-.tabs button{font:inherit;font-size:15px;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
-.tabs button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:22px}
-.p{background:var(--card);border:1px solid var(--line);border-radius:999px 999px 18px 18px;overflow:hidden;display:flex;flex-direction:column;transition:transform .3s,box-shadow .3s}
-.p:hover{transform:translateY(-4px);box-shadow:0 18px 40px -22px rgba(170,80,110,.45)}
-.p.picked{outline:3px solid var(--rose);outline-offset:3px;animation:wig .6s 2}
-.p .art{aspect-ratio:1/1;background:radial-gradient(circle at 30% 25%,var(--peach),transparent 60%),radial-gradient(circle at 75% 70%,var(--lilac),transparent 60%),var(--rose2);display:grid;place-items:center}
-.p .art svg{width:82%;height:82%}
-.p .body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:4px;flex:1}
-.p .meta{color:var(--soft);font-size:14px;flex:1}
-.p .row{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:10px}
-.price{font-family:"Nanum Myeongjo",serif;font-weight:700;white-space:nowrap}
-.p .row a{font-size:14px;min-height:44px;padding:0 16px}
-.custom{margin-top:30px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;background:var(--rose2);border-radius:28px;padding:22px 26px}
-/* cats */
-.cats{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;margin-top:30px}
+section{padding:clamp(40px,5vw,72px) 0}
+.head{display:flex;align-items:end;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:24px}
+.head p{margin:6px 0 0;color:var(--soft)}
+.cols{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,3fr);gap:20px}
+.cols.b{grid-template-columns:minmax(0,6fr) minmax(0,2.2fr);margin-top:20px}
+.coll{padding:18px}
+.coll h3{text-align:center;margin-bottom:14px}
+.items{display:grid;gap:12px}
+.item{text-align:center;display:flex;flex-direction:column;gap:3px;border-radius:14px;padding:4px;transition:.3s}
+.item .ph{aspect-ratio:1/1.1;border-radius:14px;margin-bottom:6px}
+.item b{font-family:"Nanum Myeongjo",serif;font-size:14px;font-weight:700;line-height:1.3}
+.item small{color:var(--soft);font-size:12.5px;line-height:1.35;flex:1}
+.item .price{font-family:"Nanum Myeongjo",serif;font-weight:700;white-space:nowrap;margin:4px 0}
+.item.picked{background:var(--rose2);outline:2px solid var(--rose);animation:wig .6s 2}
+/* info row */
+.info{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.info .panel{padding:22px;display:flex;flex-direction:column;gap:12px}
+.info p{margin:0;color:var(--soft);font-size:14.5px}
+.custom{justify-content:center;align-items:center;text-align:center;background:linear-gradient(160deg,var(--card),var(--rose2))!important}
+.cats{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
 .cat{background:none;border:0;padding:0;cursor:pointer;font:inherit;color:inherit;text-align:center;position:relative}
-.cat .pic{aspect-ratio:1/1.05;border-radius:50% 50% 30px 30px;background:var(--card);border:1px solid var(--line);display:grid;place-items:end center;overflow:hidden}
-.cat svg{width:86%;transition:transform .3s}
-.cat:hover svg{transform:translateY(-4px) rotate(-2deg)}
-.cat.hop svg{animation:hop .5s}
-.cat b{display:block;font-family:"Nanum Myeongjo",serif;margin-top:10px}
-.cat small{color:var(--soft);font-size:13px}
-.bubble{position:absolute;left:50%;top:-6px;transform:translate(-50%,-100%) scale(.6);opacity:0;background:var(--ink);color:var(--bg);font-size:13px;padding:8px 12px;border-radius:14px;white-space:nowrap;pointer-events:none;transition:.25s;z-index:3}
+.cat .ph{aspect-ratio:1/1;border-radius:12px;place-items:end center}
+.cat .ph>svg{width:92%;height:auto;transition:transform .3s}
+.cat:hover .ph>svg{transform:translateY(-3px)}
+.cat.hop .ph>svg{animation:hop .5s}
+.cat span.n{font-size:12px;display:block;margin-top:4px}
+.bubble{position:absolute;left:50%;top:-4px;transform:translate(-50%,-100%) scale(.6);opacity:0;background:var(--ink);color:var(--bg);font-size:12px;padding:6px 10px;border-radius:12px;white-space:nowrap;pointer-events:none;transition:.25s;z-index:3}
 .cat.talk .bubble{opacity:1;transform:translate(-50%,-100%) scale(1)}
-.catbar{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px;align-items:center}
-.catbar output{color:var(--soft);font-size:15px}
 .eye{transform-box:fill-box;transform-origin:center}.blink .eye{animation:blink .25s}
-/* info */
-.info{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:28px}
-.info div{border-top:1px solid var(--line);padding-top:16px}
-.info p{color:var(--soft);margin:6px 0 0}
-.insta{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:26px 0}
-.insta div{aspect-ratio:1/1;border-radius:20px;display:grid;place-items:center;text-align:center;padding:10px;font-size:13px;color:#5b3d45}
-.touch{text-align:center;max-width:720px;margin:0 auto;position:relative;z-index:1}
-.touch .cta{justify-content:center;margin-top:24px}
-.mail{margin-top:14px;color:var(--soft);font-size:15px}
-footer{border-top:1px solid var(--line);padding:48px max(5vw,16px) 28px}
-.fcols{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:1.4fr repeat(3,minmax(0,1fr));gap:28px}
-.fcols h3{font-size:15px;margin-bottom:10px}
-.fcols ul{list-style:none;margin:0;padding:0}.fcols li a{display:inline-block;padding:5px 0;text-decoration:none;color:var(--soft)}
+.tools{display:flex;gap:8px;flex-wrap:wrap}
+#pickOut{font-size:13px;color:var(--soft);min-height:1.4em}
+.insta{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.insta .ph{aspect-ratio:1/1;border-radius:10px}
+.insta .ph>svg{width:90%;height:90%}
+/* banner */
+.banner{position:relative;text-align:center;padding:clamp(56px,7vw,96px) 16px;overflow:hidden;background:var(--blush)}
+.banner>*{position:relative}
+.banner h2{font-size:clamp(28px,4vw,44px);margin-bottom:22px}
+.banner .mail{margin-top:12px;color:var(--soft);font-size:14px}
+footer{padding:44px 0 26px;border-top:1px solid var(--line)}
+.fcols{display:grid;grid-template-columns:1.3fr repeat(3,minmax(0,1fr));gap:28px}
+.fcols h3{font-size:15px;margin-bottom:8px}
+.fcols ul{list-style:none;margin:0;padding:0}.fcols li a{display:inline-block;padding:5px 0;text-decoration:none;color:var(--soft);font-size:14.5px}
 .fcols li a:hover{color:var(--rose)}
-.copy{max-width:1180px;margin:30px auto 0;color:var(--soft);font-size:13px}
+.copy{margin-top:28px;color:var(--soft);font-size:13px}
 /* floating cat + paws */
-#buddy{position:fixed;right:18px;bottom:0;width:96px;height:84px;border:0;background:none;cursor:pointer;z-index:30;padding:0;transform:translateY(34px);transition:transform .35s}
-#buddy:hover,#buddy.up{transform:translateY(4px)}
-#buddy svg{width:100%;height:100%}
-#purr{position:fixed;right:22px;bottom:92px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:6px 12px;font-size:13px;z-index:30;opacity:0;transition:.3s;pointer-events:none}
+#buddy{position:fixed;right:18px;bottom:0;width:92px;height:80px;border:0;background:none;cursor:pointer;z-index:30;padding:0;transform:translateY(32px);transition:transform .35s}
+#buddy:hover,#buddy.up{transform:translateY(4px)}#buddy svg{width:100%;height:100%}
+#purr{position:fixed;right:22px;bottom:88px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:6px 12px;font-size:13px;z-index:30;opacity:0;transition:.3s;pointer-events:none}
 #purr.on{opacity:1}
 .paw{position:absolute;width:22px;height:22px;pointer-events:none;z-index:25;animation:fade 1.6s forwards;color:var(--rose)}
 .toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:999px;font-size:14px;opacity:0;transition:.3s;z-index:40}
 .toast.on{opacity:1;transform:translate(-50%,0)}
-@keyframes hop{40%{transform:translateY(-14px)}}
-@keyframes wig{25%{transform:rotate(-1.5deg)}75%{transform:rotate(1.5deg)}}
-@keyframes blink{50%{transform:scaleY(.1)}}
-@keyframes fade{to{opacity:0;transform:translateY(-10px)}}
-@keyframes drift{50%{transform:translate(18px,-14px) scale(1.06)}}
-.blooms i{animation:drift 14s ease-in-out infinite}
+@keyframes hop{40%{transform:translateY(-12px)}}@keyframes wig{25%{transform:rotate(-1.5deg)}75%{transform:rotate(1.5deg)}}
+@keyframes blink{50%{transform:scaleY(.1)}}@keyframes fade{to{opacity:0;transform:translateY(-10px)}}
+@keyframes drift{50%{transform:translate(14px,-10px) scale(1.05)}}
+.roses i{animation:drift 16s ease-in-out infinite}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
-@media(max-width:900px){.hero{grid-template-columns:1fr;min-height:0}.stage{max-width:420px}.cats{grid-template-columns:repeat(3,minmax(0,1fr))}.fcols{grid-template-columns:1fr 1fr}}
-@media(max-width:600px){.nav{gap:4px}.logo{font-size:17px}.icon{padding:10px 8px}.svc,.info{grid-template-columns:1fr}.insta{grid-template-columns:repeat(2,minmax(0,1fr))}.cats{grid-template-columns:repeat(2,minmax(0,1fr))}.nav nav{order:3;width:100%;overflow-x:auto;flex-wrap:nowrap}.nav nav a{flex:none}#buddy{width:76px;height:66px}}
+@media(max-width:1000px){.cols,.cols.b{grid-template-columns:1fr}.info{grid-template-columns:1fr 1fr}.svc{grid-template-columns:1fr;margin-top:24px}}
+@media(max-width:760px){.hero .wrap{grid-template-columns:1fr}.scene{min-height:300px;order:-1;margin:0 calc(-1*max(4vw,16px))}.hero .txt{padding:8px 0 40px}.fcols{grid-template-columns:1fr 1fr}.nav nav{order:3;width:100%;overflow-x:auto;flex-wrap:nowrap;margin:0}.nav nav a{flex:none}}
+@media(max-width:560px){.info{grid-template-columns:1fr}.items{grid-template-columns:repeat(2,minmax(0,1fr))!important}.logo{font-size:21px}.icon{padding:10px 8px}#buddy{width:72px;height:64px}}
 </style>
 </head>
 <body>
 <header>
-  <div class="nav">
-    <a class="logo" href="https://www.furfloral.com/" aria-label="Fur &amp; Floral home"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="22" r="14" fill="var(--rose2)"/><path d="M10 16 L12 5 L19 11 M30 16 L28 5 L21 11" fill="var(--rose)" /><circle cx="15" cy="21" r="1.8" fill="var(--ink)"/><circle cx="25" cy="21" r="1.8" fill="var(--ink)"/><path d="M18.5 25 q1.5 1.6 3 0" stroke="var(--ink)" fill="none" stroke-width="1.3"/></svg>FUR &amp; FLORAL</a>
+  <div class="wrap nav">
+    <a class="logo" href="https://www.furfloral.com/">FUR &amp; FLORAL</a>
     <nav aria-label="Main">
       <a href="#top">Home</a>
       <a href="https://www.furfloral.com/bouquets">Bouquets</a>
       <a href="https://www.furfloral.com/wedding">Weddings</a>
       <a href="https://www.furfloral.com/contact">Contact</a>
     </nav>
-    <a class="icon" href="https://www.furfloral.com/account" aria-label="Login account"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>Login</a>
-    <a class="icon" href="https://www.furfloral.com/cart" aria-label="Cart"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 8h14l-1.4 12H6.4z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>0</a>
+    <div class="icons">
+      <a class="icon" href="https://www.furfloral.com/account" aria-label="Login account"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>Login</a>
+      <a class="icon" href="https://www.furfloral.com/cart" aria-label="Cart, 0 items"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 8h14l-1.4 12H6.4z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>0</a>
+    </div>
   </div>
 </header>
 
 <main id="top">
-<section class="band">
-  <div class="blooms" aria-hidden="true">
-    <i style="width:420px;height:420px;background:#ffc9d6;left:-80px;top:-60px"></i>
-    <i style="width:360px;height:360px;background:#ffe0c9;right:8%;top:6%;animation-delay:-4s"></i>
-    <i style="width:380px;height:380px;background:#dccbf2;right:-60px;bottom:-40px;animation-delay:-8s"></i>
-    <i style="width:260px;height:260px;background:#cfe3c9;left:34%;bottom:-60px;opacity:.5"></i>
+<div class="hero">
+  <div class="roses" aria-hidden="true">
+    <i style="width:300px;height:300px;background:#f7b6c5;right:-60px;top:-80px"></i>
+    <i style="width:260px;height:260px;background:#fbd0d9;right:30%;bottom:-120px"></i>
   </div>
-  <div class="wrap hero">
-    <div>
+  <div class="wrap">
+    <div class="txt">
       <span class="kr">꽃과 고양이 · Auckland flower studio</span>
-      <h1>Flowers wrapped with a little warmth</h1>
-      <p class="lead">Handcrafted bouquets inspired by warmth and quiet happiness, made in Auckland with five cats watching every ribbon being tied.</p>
+      <h1>Handcrafted bouquets inspired by warmth and quiet happiness.</h1>
       <div class="cta">
-        <a class="btn" href="#shop">Shop bouquets</a>
-        <a class="btn ghost" href="https://www.furfloral.com/wedding">Wedding portfolio</a>
+        <a class="btn" href="#shop">Shop Bouquets</a>
+        <a class="btn ghost" href="https://www.furfloral.com/wedding">Wedding Portfolio</a>
       </div>
+      <p class="pin"><svg width="16" height="16" viewBox="0 0 24 24" fill="var(--rose)"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Auckland delivery &amp; local pickup</p>
     </div>
-    <div class="stage">
-      <svg viewBox="0 0 400 400" id="heroArt" role="img" aria-label="A wrapped pastel bouquet with a cat sitting beside it"></svg>
-      <div class="note">🌷 Auckland delivery &amp; local pickup</div>
+    <div class="scene" id="scene" role="img" aria-label="Pink roses with a studio cat"></div>
+  </div>
+</div>
+
+<div class="wrap">
+  <div class="svc">
+    <article class="panel"><span class="ic"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M20 34 L32 60 L44 34Z" fill="#ffd9c7"/><circle cx="24" cy="26" r="9" fill="#e98aa0"/><circle cx="40" cy="26" r="9" fill="#f6b8c6"/><circle cx="32" cy="16" r="9" fill="#f4a7b9"/></svg></span><div><h3>Bouquets</h3><p>Handcrafted seasonal blooms for gifts and meaningful moments.</p><a href="https://www.furfloral.com/bouquets">View Collection →</a></div></article>
+    <article class="panel"><span class="ic"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M22 58 V30 a10 10 0 0 1 20 0 V58" fill="none" stroke="#d9798f" stroke-width="2.5"/><circle cx="32" cy="22" r="7" fill="#fbe1e7" stroke="#d9798f" stroke-width="2"/><path d="M16 58 h32" stroke="#9ab896" stroke-width="2.5"/></svg></span><div><h3>Weddings</h3><p>Bridal bouquets, ceremony flowers and reception styling.</p><a href="https://www.furfloral.com/wedding">View Portfolio →</a></div></article>
+    <article class="panel"><span class="ic"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="14" y="32" width="36" height="22" rx="5" fill="#fbe1e7"/><path d="M14 40h36" stroke="#d9798f" stroke-width="2.5"/><path d="M32 32 v-8" stroke="#d9798f" stroke-width="2"/><circle cx="32" cy="19" r="5" fill="#f7d06e"/></svg></span><div><h3>Events</h3><p>Birthdays, baby showers, engagements and corporate events.</p><span class="soon">Gallery coming soon</span></div></article>
+  </div>
+</div>
+
+<section id="shop">
+  <div class="wrap">
+    <div class="head">
+      <div><span class="kr">꽃다발 · Shop</span><h2>Our collections</h2><p>Every bouquet is hand-tied to order.</p></div>
+      <a class="btn ghost" href="https://www.furfloral.com/bouquets">View all bouquets</a>
     </div>
+    <div class="cols" id="rowA"></div>
+    <div class="cols b" id="rowB"></div>
   </div>
 </section>
 
-<section class="band" id="services">
-  <div class="wrap">
-    <span class="kr">우리의 꽃 · What we make</span>
-    <h2>For gifts, weddings and every small celebration</h2>
-    <div class="svc">
-      <article><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M20 34 L32 60 L44 34Z" fill="var(--peach)"/><circle cx="24" cy="26" r="9" fill="var(--rose)"/><circle cx="40" cy="26" r="9" fill="var(--lilac)"/><circle cx="32" cy="16" r="9" fill="#f6b8c6"/></svg><h3>Bouquets</h3><p>Handcrafted seasonal blooms for gifts and meaningful moments.</p><a href="https://www.furfloral.com/bouquets">View collection →</a></article>
-      <article><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="24" r="16" fill="none" stroke="var(--rose)" stroke-width="3"/><circle cx="32" cy="10" r="6" fill="var(--rose2)" stroke="var(--rose)"/><path d="M14 56 q18-14 36 0" stroke="var(--sage)" stroke-width="3" fill="none"/></svg><h3>Weddings</h3><p>Bridal bouquets, ceremony flowers and reception styling.</p><a href="https://www.furfloral.com/wedding">View portfolio →</a></article>
-      <article><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="12" y="30" width="40" height="24" rx="6" fill="var(--rose2)"/><path d="M12 38h40" stroke="var(--rose)" stroke-width="3"/><circle cx="22" cy="20" r="7" fill="var(--lilac)"/><circle cx="42" cy="18" r="8" fill="var(--peach)"/></svg><h3>Events</h3><p>Birthdays, baby showers, engagements and corporate events.</p><span class="soon">Gallery coming soon</span></article>
+<section style="padding-top:0">
+  <div class="wrap info">
+    <div class="panel custom">
+      <h3 style="font-size:22px">Something just for you?</h3>
+      <p>Custom colours, sizes and occasions.</p>
+      <a class="btn" href="https://www.furfloral.com/new-page-7">Enquire Now</a>
     </div>
-  </div>
-</section>
-
-<section class="band" id="shop" style="background:linear-gradient(var(--bg),var(--rose2) 40%,var(--bg))">
-  <div class="wrap">
-    <span class="kr">꽃다발 · Shop</span>
-    <h2>Choose your bouquet</h2>
-    <p class="lead">Every bouquet is hand-tied to order. Tap a bouquet to order it on our store.</p>
-    <div class="tabs" role="group" aria-label="Collections" id="tabs"></div>
-    <div class="grid" id="grid"></div>
-    <div class="custom">
-      <div><h3>Something just for you?</h3><span style="color:var(--soft)">Custom colours, sizes and occasions.</span></div>
-      <a class="btn" href="https://www.furfloral.com/new-page-7">Enquire now</a>
-    </div>
-  </div>
-</section>
-
-<section class="band" id="cats">
-  <div class="wrap">
-    <span class="kr">우리 고양이 · Meet the team</span>
-    <h2>Five cats, one flower studio</h2>
-    <p class="lead">Dollar, Pound, Meimei, Yoyo and Mimi rest beside the flowers, watch bouquets being wrapped and sometimes model for our photos. Tap one to say hello.</p>
-    <div class="cats" id="catRow"></div>
-    <div class="catbar">
-      <button class="btn" id="pick" type="button">🐾 Let a cat pick my bouquet</button>
-      <button class="btn ghost" id="pawToggle" type="button" aria-pressed="false">Paw-print trail: off</button>
+    <div class="panel" id="cats">
+      <div><span class="kr">우리 고양이</span><h3>Meet our five cats</h3></div>
+      <p>Dollar, Pound, Meimei, Yoyo and Mimi rest beside the flowers, watch bouquets being wrapped and sometimes model in our photos. Tap one to say hello.</p>
+      <div class="cats" id="catRow"></div>
+      <div class="tools">
+        <button class="btn sm" id="pick" type="button">🐾 Let a cat pick my bouquet</button>
+        <button class="btn sm ghost" id="pawToggle" type="button" aria-pressed="false">Paw trail: off</button>
+      </div>
       <output id="pickOut" aria-live="polite"></output>
     </div>
+    <div class="panel">
+      <div><span class="kr">배송 안내</span><h3>Delivery &amp; ordering</h3></div>
+      <p>Auckland delivery and local pickup.</p>
+      <p>Graduation and seasonal pre-orders need 3 working days.</p>
+      <p>You can also order by direct message on Instagram @furfloral.</p>
+      <a class="btn sm ghost" href="https://www.furfloral.com/new-page" style="align-self:start">Delivery details</a>
+    </div>
+    <div class="panel">
+      <div><span class="kr">인스타그램</span><h3>@furfloral</h3></div>
+      <div class="insta" id="insta"></div>
+      <a class="btn sm" href="https://www.instagram.com/furfloral" style="align-self:start">Follow @furfloral</a>
+    </div>
   </div>
 </section>
 
-<section class="band" id="info">
-  <div class="wrap">
-    <span class="kr">배송 안내 · Ordering</span>
-    <h2>How ordering works</h2>
-    <div class="info">
-      <div><h3>Auckland delivery &amp; pickup</h3><p>We deliver across Auckland, or you can collect locally. <a href="https://www.furfloral.com/new-page">Delivery details</a></p></div>
-      <div><h3>Pre-orders</h3><p>Seasonal bouquets such as graduation flowers need 3 working days' notice.</p></div>
-      <div><h3>Message us</h3><p>You can also order by direct message on <a href="https://www.instagram.com/furfloral">Instagram</a>.</p></div>
-    </div>
-    <div class="insta" aria-label="From our Instagram">
-      <div style="background:linear-gradient(135deg,#f9cfe0,#dccbf2)">Pink tablescape</div>
-      <div style="background:linear-gradient(135deg,#f6b1b8,#fff1ee)">Red &amp; white roses</div>
-      <div style="background:linear-gradient(135deg,#fbd3de,#ffe5d6)">Pink bouquet</div>
-      <div style="background:linear-gradient(135deg,#ffe6b8,#d8e9cf)">Graduation pre-order</div>
-    </div>
-    <a class="btn ghost" href="https://www.instagram.com/furfloral">Follow @furfloral</a>
+<div class="banner">
+  <div class="roses" aria-hidden="true">
+    <i style="width:320px;height:320px;background:#f7b6c5;left:-90px;top:-40px"></i>
+    <i style="width:240px;height:240px;background:#fde0e6;left:12%;bottom:-120px"></i>
+    <i style="width:320px;height:320px;background:#f7b6c5;right:-90px;bottom:-60px"></i>
+    <i style="width:220px;height:220px;background:#ffe0d2;right:14%;top:-100px"></i>
   </div>
-</section>
-
-<section class="band">
-  <div class="blooms" aria-hidden="true">
-    <i style="width:340px;height:340px;background:#ffc9d6;left:10%;top:0"></i>
-    <i style="width:300px;height:300px;background:#dccbf2;right:12%;bottom:0;animation-delay:-6s"></i>
+  <span class="kr">함께 만들어요</span>
+  <h2>Let's Create Something Beautiful Together</h2>
+  <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap">
+    <a class="btn" href="mailto:info@furfloral.com">Get In Touch</a>
+    <button class="btn ghost" id="copyMail" type="button">Copy email</button>
   </div>
-  <div class="touch">
-    <span class="kr">함께 만들어요</span>
-    <h2>Let's create something beautiful together</h2>
-    <div class="cta">
-      <a class="btn" href="mailto:info@furfloral.com">Get in touch</a>
-      <button class="btn ghost" id="copyMail" type="button">Copy email</button>
-    </div>
-    <p class="mail">info@furfloral.com</p>
-  </div>
-</section>
+  <p class="mail">info@furfloral.com</p>
+</div>
 </main>
 
 <footer>
-  <div class="fcols">
-    <div><a class="logo" href="https://www.furfloral.com/" style="margin-bottom:10px">FUR &amp; FLORAL</a><p style="color:var(--soft);margin:0">Handcrafted bouquets inspired by warmth and quiet happiness.<br>info@furfloral.com</p></div>
-    <div><h3>Policies</h3><ul><li><a href="https://www.furfloral.com/new-page-3">Privacy policy</a></li><li><a href="https://www.furfloral.com/new-page-2">Terms and conditions</a></li></ul></div>
-    <div><h3>Customer service</h3><ul><li><a href="https://www.furfloral.com/contact">Contact us</a></li><li><a href="https://www.furfloral.com/new-page">Delivery</a></li><li><a href="https://www.furfloral.com/refund-policy">Refund policy</a></li></ul></div>
-    <div><h3>About us</h3><ul><li><a href="https://www.furfloral.com/about">Our story</a></li><li><a href="https://www.furfloral.com/event-floral">Event floral</a></li><li><a href="https://www.furfloral.com/wedding">Wedding floral</a></li><li><a href="https://www.instagram.com/furfloral">Instagram</a></li></ul></div>
+  <div class="wrap">
+    <div class="fcols">
+      <div><a class="logo" href="https://www.furfloral.com/">FUR &amp; FLORAL</a><p style="color:var(--soft);font-size:14.5px;margin:8px 0 0">Handcrafted bouquets inspired by warmth and quiet happiness.<br>info@furfloral.com</p></div>
+      <div><h3>Policies</h3><ul><li><a href="https://www.furfloral.com/new-page-3">Privacy Policy</a></li><li><a href="https://www.furfloral.com/new-page-2">Terms and Conditions</a></li></ul></div>
+      <div><h3>Customer Service</h3><ul><li><a href="https://www.furfloral.com/contact">Contact us</a></li><li><a href="https://www.furfloral.com/new-page">Delivery</a></li><li><a href="https://www.furfloral.com/refund-policy">Refund policy</a></li></ul></div>
+      <div><h3>About Us</h3><ul><li><a href="https://www.furfloral.com/about">Our Story</a></li><li><a href="https://www.furfloral.com/event-floral">Event Floral</a></li><li><a href="https://www.furfloral.com/wedding">Wedding Floral</a></li></ul></div>
+    </div>
+    <p class="copy">© Fur &amp; Floral · Auckland, New Zealand</p>
   </div>
-  <p class="copy">© Fur &amp; Floral · Auckland, New Zealand</p>
 </footer>
 
 <button id="buddy" type="button" aria-label="Pet the studio cat"></button>
@@ -257,93 +253,86 @@ footer{border-top:1px solid var(--line);padding:48px max(5vw,16px) 28px}
 <script>
 {
 const S='https://www.furfloral.com/store/p/',S1='https://www.furfloral.com/store-1/p/';
+// [collection, name, detail, price, product url, illustration, flower count, photo file in images/]
 const P=[
- ['Signature','Petite Bouquet','Small, about 25 cm · seasonal flowers in your palette',98,S+'small-flower-bouquet-auckland','mix',4],
- ['Signature','Classic Bouquet','Medium, about 35 cm · for birthdays and celebrations',128,S+'classic-bouquet-medium-size','mix',6],
- ['Signature','Premium Bouquet','Large, about 45 cm · a generous seasonal mix',168,S+'premium-bouquet-auckland','mix',8],
- ['Signature','Luxury Bouquet','Extra large, about 55 cm · a statement for milestones',230,S+'luxury-bouquet-auckland','mix',11],
- ['Tulip','Petite Tulips','15 premium tulips, soft and natural',98,S+'tulips-auckland','tulip',5],
- ['Tulip','Classic Tulip','About 25 seasonal tulips in our signature wrap',118,S+'classic-tulip-bouquet','tulip',7],
- ['Tulip','Grand Tulips','35–40 premium tulips, rich and full',138,S+'tulips-bouquet-auckland','tulip',10],
- ['Rose','Rosé Whisper · 7 Roses','7 premium roses in your chosen palette',105,S+'rose-bouquet-7-roses-auckland','rose',4],
- ['Rose','Rosé Whisper · 9 Roses','9 premium roses in a romantic wrap',125,S+'rose-whisper-9-roses','rose',5],
- ['Rose','Rosé Whisper · 11 Roses','11 premium roses in your chosen palette',145,S+'rose-bouquet-11-roses-auckland','rose',6],
- ['Rose','Rosé Whisper · 21 Roses','21 premium roses in your chosen palette',215,S+'rose-bouquet-21-roses-auckland','rose',8],
- ['Rose','Rosé Whisper · 33 Roses','33 premium roses for anniversaries',305,S+'rose-bouquet-33-roses-auckland','rose',10],
- ['Rose','Rosé Whisper · 52 Roses','52 premium roses, a true statement',520,S+'rose-bouquet-52-roses-auckland','rose',12],
- ['Bloom Bucket','Bloom Bucket · Classic','Seasonal flowers with a plush companion',180,S1+'bloom-bucket-classic','bucket',5],
- ['Bloom Bucket','Bloom Bucket · Grand','More flowers, plus a plush companion',230,S1+'bloom-bucket-grand','bucket',8]];
-const PAL=['#f4a7b9','#f9c9d4','#c8b5e6','#ffd3bf','#fff1f3','#e98aa0','#f7d8a8'];
+ ['Signature','Petite Bouquet','Small, about 25 cm',98,S+'small-flower-bouquet-auckland','mix',4,'petite-bouquet'],
+ ['Signature','Classic Bouquet','Medium, about 35 cm',128,S+'classic-bouquet-medium-size','mix',6,'classic-bouquet'],
+ ['Signature','Premium Bouquet','Large, about 45 cm',168,S+'premium-bouquet-auckland','mix',8,'premium-bouquet'],
+ ['Signature','Luxury Bouquet','Extra large, about 55 cm',230,S+'luxury-bouquet-auckland','mix',11,'luxury-bouquet'],
+ ['Tulip','Petite Tulips','15 premium tulips',98,S+'tulips-auckland','tulip',5,'petite-tulips'],
+ ['Tulip','Classic Tulip','About 25 tulips',118,S+'classic-tulip-bouquet','tulip',7,'classic-tulip'],
+ ['Tulip','Grand Tulips','35–40 tulips',138,S+'tulips-bouquet-auckland','tulip',10,'grand-tulips'],
+ ['Rose','7 Roses','Your chosen palette',105,S+'rose-bouquet-7-roses-auckland','rose',4,'roses-7'],
+ ['Rose','9 Roses','Romantic wrap',125,S+'rose-whisper-9-roses','rose',5,'roses-9'],
+ ['Rose','11 Roses','Your chosen palette',145,S+'rose-bouquet-11-roses-auckland','rose',6,'roses-11'],
+ ['Rose','21 Roses','Your chosen palette',215,S+'rose-bouquet-21-roses-auckland','rose',8,'roses-21'],
+ ['Rose','33 Roses','For anniversaries',305,S+'rose-bouquet-33-roses-auckland','rose',10,'roses-33'],
+ ['Rose','52 Roses','A statement bouquet',520,S+'rose-bouquet-52-roses-auckland','rose',12,'roses-52'],
+ ['Bloom Bucket','Bloom Bucket Classic','With a plush companion',180,S1+'bloom-bucket-classic','bucket',5,'bloom-bucket-classic'],
+ ['Bloom Bucket','Bloom Bucket Grand','More flowers + plush',230,S1+'bloom-bucket-grand','bucket',8,'bloom-bucket-grand']];
+const PAL=['#f4a7b9','#f9c9d4','#e9b8d0','#ffd3bf','#fff1f3','#e98aa0','#f7d8a8'];
 const rnd=s=>{let x=Math.sin(s)*1e4;return x-Math.floor(x)};
-const rose=(x,y,r,c)=>`<g><circle cx="${x}" cy="${y}" r="${r}" fill="${c}"/><path d="M${x-r*.5} ${y} a${r*.5} ${r*.5} 0 1 1 ${r*.6} ${r*.35} M${x-r*.2} ${y-r*.1} a${r*.25} ${r*.25} 0 1 1 ${r*.3} ${r*.2}" stroke="rgba(120,40,60,.35)" stroke-width="1.6" fill="none"/></g>`;
-const tulip=(x,y,r,c)=>`<g><path d="M${x} ${y+r*2.4} V${y+r*.6}" stroke="#8fb08a" stroke-width="2.5"/><path d="M${x-r} ${y-r*.4} Q${x-r} ${y+r*1.2} ${x} ${y+r*1.1} Q${x+r} ${y+r*1.2} ${x+r} ${y-r*.4} L${x+r*.45} ${y} L${x} ${y-r*.8} L${x-r*.45} ${y}Z" fill="${c}"/><path d="M${x} ${y-r*.8} V${y+r}" stroke="rgba(120,40,60,.25)" stroke-width="1.4"/></g>`;
+const rose=(x,y,r,c)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${c}"/><path d="M${x-r*.5} ${y} a${r*.5} ${r*.5} 0 1 1 ${r*.6} ${r*.35} M${x-r*.2} ${y-r*.1} a${r*.25} ${r*.25} 0 1 1 ${r*.3} ${r*.2}" stroke="rgba(120,40,60,.35)" stroke-width="1.6" fill="none"/>`;
+const tulip=(x,y,r,c)=>`<path d="M${x} ${y+r*2.4} V${y+r*.6}" stroke="#8fb08a" stroke-width="2.5"/><path d="M${x-r} ${y-r*.4} Q${x-r} ${y+r*1.2} ${x} ${y+r*1.1} Q${x+r} ${y+r*1.2} ${x+r} ${y-r*.4} L${x+r*.45} ${y} L${x} ${y-r*.8} L${x-r*.45} ${y}Z" fill="${c}"/>`;
 const leaf=(x,y,a)=>`<ellipse cx="${x}" cy="${y}" rx="7" ry="17" fill="#9ab896" transform="rotate(${a} ${x} ${y})"/>`;
 function bouquet(type,n,seed){
-  let s='',heads='';
-  const cx=100,top=62,spread=22+n*3.2;
-  for(let i=0;i<n+3;i++)s+=leaf(cx-spread+rnd(seed+i)*spread*2,top+20+rnd(seed+i*3)*30,-40+rnd(seed+i*7)*80);
-  for(let i=0;i<n;i++){
-    const a=(i/n)*Math.PI*2+seed,d=i?spread*(.45+rnd(seed+i)*.5):0;
-    const x=cx+Math.cos(a)*d,y=top+Math.sin(a)*d*.6,r=13+rnd(seed*2+i)*5,c=type==='rose'?['#e98aa0','#f4a7b9','#fbe1e7','#d96b86'][i%4]:PAL[(i+seed)%PAL.length];
-    heads+=type==='tulip'?tulip(x,y,r*.85,c):type==='mix'&&i%3===2?`<circle cx="${x}" cy="${y}" r="${r*.8}" fill="#fff"/><circle cx="${x}" cy="${y}" r="${r*.3}" fill="#f7d06e"/>`:rose(x,y,r,c);
-  }
-  const wrap=type==='bucket'
-    ?`<path d="M58 104 L68 180 H132 L142 104Z" fill="#f2e6dc"/><path d="M58 104 H142" stroke="#d9c4b4" stroke-width="5"/><path d="M62 104 Q100 40 138 104" fill="none" stroke="#cdb8a8" stroke-width="3"/><g transform="translate(118 136)"><circle r="17" fill="#d8b393"/><circle cx="-12" cy="-13" r="6" fill="#d8b393"/><circle cx="12" cy="-13" r="6" fill="#d8b393"/><circle cx="-5" cy="-2" r="2" fill="#3b2a2f"/><circle cx="5" cy="-2" r="2" fill="#3b2a2f"/><ellipse cy="6" rx="6" ry="4" fill="#f3dcc8"/></g>`
-    :`<path d="M${100-spread-26} 86 L100 186 L${100+spread+26} 86 Q100 104 ${100-spread-26} 86Z" fill="#fbe9e4"/><path d="M${100-spread-14} 92 L100 186 L${100+spread+14} 92" fill="#ffd9c7" opacity=".85"/><path d="M84 150 q16 10 32 0 M100 150 l-14 26 M100 150 l14 26" stroke="#e07f98" stroke-width="3" fill="none"/>`;
-  return `<svg viewBox="0 0 200 200" aria-hidden="true"><ellipse cx="100" cy="190" rx="50" ry="6" fill="rgba(120,60,80,.12)"/>${s}${heads}${wrap}</svg>`;
-}
+  let s='',h='';const cx=100,top=62,sp=22+n*3.2;
+  for(let i=0;i<n+3;i++)s+=leaf(cx-sp+rnd(seed+i)*sp*2,top+20+rnd(seed+i*3)*30,-40+rnd(seed+i*7)*80);
+  for(let i=0;i<n;i++){const a=(i/n)*Math.PI*2+seed,d=i?sp*(.45+rnd(seed+i)*.5):0,x=cx+Math.cos(a)*d,y=top+Math.sin(a)*d*.6,r=13+rnd(seed*2+i)*5,
+    c=type==='rose'?['#e98aa0','#f4a7b9','#fbe1e7','#d96b86'][i%4]:PAL[(i+seed)%PAL.length];
+    h+=type==='tulip'?tulip(x,y,r*.85,c):type==='mix'&&i%3===2?`<circle cx="${x}" cy="${y}" r="${r*.8}" fill="#fff"/><circle cx="${x}" cy="${y}" r="${r*.3}" fill="#f7d06e"/>`:rose(x,y,r,c)}
+  const w=type==='bucket'
+   ?`<path d="M58 104 L68 180 H132 L142 104Z" fill="#f2e6dc"/><path d="M58 104 H142" stroke="#d9c4b4" stroke-width="5"/><g transform="translate(118 136)"><circle r="17" fill="#d8b393"/><circle cx="-12" cy="-13" r="6" fill="#d8b393"/><circle cx="12" cy="-13" r="6" fill="#d8b393"/><circle cx="-5" cy="-2" r="2" fill="#3b2a2f"/><circle cx="5" cy="-2" r="2" fill="#3b2a2f"/><ellipse cy="6" rx="6" ry="4" fill="#f3dcc8"/></g>`
+   :`<path d="M${74-sp} 86 L100 186 L${126+sp} 86 Q100 104 ${74-sp} 86Z" fill="#fbe9e4"/><path d="M${86-sp} 92 L100 186 L${114+sp} 92" fill="#ffd9c7" opacity=".85"/><path d="M84 150 q16 10 32 0 M100 150 l-14 26 M100 150 l14 26" stroke="#e07f98" stroke-width="3" fill="none"/>`;
+  return `<svg viewBox="0 0 200 200" aria-hidden="true"><ellipse cx="100" cy="190" rx="50" ry="6" fill="rgba(120,60,80,.12)"/>${s}${h}${w}</svg>`}
+// real photo on top of the illustration; removed automatically if the file isn't there yet
+const photo=(f,alt)=>`<img src="images/${f}.jpg" alt="${alt}" loading="lazy" onerror="this.remove()">`;
 const CATS=[
- {n:'Dollar',k:'달러',fur:'#f0b47a',stripe:'#d68a4d',eye:'#5a8a4a',say:'Mrrp! Roses are my favourite.',pitch:1,like:'Rose'},
- {n:'Pound',k:'파운드',fur:'#a9a6b1',stripe:'#8a8794',eye:'#d9a441',say:'I supervise the ribbon.',pitch:.8,like:'Signature'},
- {n:'Meimei',k:'메이메이',fur:'#fff8f2',stripe:'#e8b27e',eye:'#5b8fc4',say:'Tulips, please! 🌷',pitch:1.25,like:'Tulip'},
- {n:'Yoyo',k:'요요',fur:'#3d3438',stripe:'#2b2427',eye:'#e3c04f',say:'I nap in the bloom bucket.',pitch:.9,like:'Bloom Bucket'},
- {n:'Mimi',k:'미미',fur:'#f3e3cc',stripe:'#d9c0a0',eye:'#7a5b3e',say:'Meow~ you smell like flowers.',pitch:1.4,like:'Signature'}];
-function cat(c,id){
-  const ink=c.fur==='#3d3438'?'#f6e8ec':'#3b2a2f';
-  return `<svg viewBox="0 0 120 120" aria-hidden="true" id="${id||''}"><path d="M92 104 q24-6 16-30" stroke="${c.stripe}" stroke-width="9" fill="none" stroke-linecap="round"/><ellipse cx="60" cy="96" rx="34" ry="24" fill="${c.fur}"/><path d="M34 40 L36 14 L52 30 M86 40 L84 14 L68 30" fill="${c.fur}" stroke="${c.fur}" stroke-width="4" stroke-linejoin="round"/><path d="M38 34 L39 22 L47 30 M82 34 L81 22 L73 30" fill="#f6b8c6"/><circle cx="60" cy="52" r="28" fill="${c.fur}"/><path d="M52 27 v8 M60 25 v9 M68 27 v8" stroke="${c.stripe}" stroke-width="3" stroke-linecap="round"/><g class="eye"><ellipse cx="49" cy="52" rx="4.4" ry="5.4" fill="${c.eye}"/><circle cx="50" cy="50" r="1.6" fill="#fff"/></g><g class="eye"><ellipse cx="71" cy="52" rx="4.4" ry="5.4" fill="${c.eye}"/><circle cx="72" cy="50" r="1.6" fill="#fff"/></g><path d="M58 60 h4 l-2 2.4z" fill="#e07f98"/><path d="M56 64 q4 4 4 0 q0 4 4 0" stroke="${ink}" stroke-width="1.4" fill="none"/><path d="M40 62 h-12 M40 66 l-11 3 M80 62 h12 M80 66 l11 3" stroke="${ink}" stroke-width="1" opacity=".5"/><ellipse cx="42" cy="62" rx="5" ry="3" fill="#f6b8c6" opacity=".55"/><ellipse cx="78" cy="62" rx="5" ry="3" fill="#f6b8c6" opacity=".55"/><ellipse cx="48" cy="116" rx="9" ry="5" fill="${c.fur}" stroke="${c.stripe}"/><ellipse cx="72" cy="116" rx="9" ry="5" fill="${c.fur}" stroke="${c.stripe}"/></svg>`;
-}
-/* hero */
-const hb=bouquet('mix',9,3).replace(/<svg[^>]*>|<\/svg>/g,'');
-document.getElementById('heroArt').innerHTML=`<g transform="translate(40 20) scale(1.55)">${hb}</g><g transform="translate(250 230) scale(1.25)">${cat(CATS[0]).replace(/<svg[^>]*>|<\/svg>/g,'')}</g><circle cx="330" cy="70" r="5" fill="#f4a7b9" opacity=".7"/><circle cx="60" cy="300" r="7" fill="#c8b5e6" opacity=".6"/>`;
-/* shop */
-const cols=['All','Signature','Tulip','Rose','Bloom Bucket'];
-const tabs=document.getElementById('tabs'),grid=document.getElementById('grid');
-let cur='All';
-function renderTabs(){tabs.innerHTML=cols.map(c=>`<button type="button" aria-pressed="${c===cur}" data-c="${c}">${c==='All'?'All flowers':c+(c==='Bloom Bucket'?'s':' collection')}</button>`).join('')}
-function renderGrid(){grid.innerHTML=P.map((p,i)=>[p,i]).filter(([p])=>cur==='All'||p[0]===cur).map(([p,i])=>`<article class="p" id="p${i}"><div class="art">${bouquet(p[5],p[6],i+1)}</div><div class="body"><h3>${p[1]}</h3><span class="meta">${p[2]}</span><div class="row"><span class="price">$${p[3].toFixed(2)}</span><a class="btn" href="${p[4]}">Add to cart</a></div></div></article>`).join('')}
-tabs.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cur=b.dataset.c;renderTabs();renderGrid()});
-renderTabs();renderGrid();
+ {n:'Dollar',fur:'#f0b47a',st:'#d68a4d',eye:'#5a8a4a',say:'Mrrp! Roses are my favourite.',p:1,like:'Rose'},
+ {n:'Pound',fur:'#a9a6b1',st:'#8a8794',eye:'#d9a441',say:'I supervise the ribbon.',p:.8,like:'Signature'},
+ {n:'Meimei',fur:'#fff8f2',st:'#e8b27e',eye:'#5b8fc4',say:'Tulips, please! 🌷',p:1.25,like:'Tulip'},
+ {n:'Yoyo',fur:'#3d3438',st:'#2b2427',eye:'#e3c04f',say:'I nap in the bloom bucket.',p:.9,like:'Bloom Bucket'},
+ {n:'Mimi',fur:'#f3e3cc',st:'#d9c0a0',eye:'#7a5b3e',say:'Meow~ you smell like flowers.',p:1.4,like:'Signature'}];
+function cat(c){const k=c.fur==='#3d3438'?'#f6e8ec':'#3b2a2f';
+  return `<svg viewBox="0 0 120 120" aria-hidden="true"><path d="M92 104 q24-6 16-30" stroke="${c.st}" stroke-width="9" fill="none" stroke-linecap="round"/><ellipse cx="60" cy="96" rx="34" ry="24" fill="${c.fur}"/><path d="M34 40 L36 14 L52 30 M86 40 L84 14 L68 30" fill="${c.fur}" stroke="${c.fur}" stroke-width="4" stroke-linejoin="round"/><path d="M38 34 L39 22 L47 30 M82 34 L81 22 L73 30" fill="#f6b8c6"/><circle cx="60" cy="52" r="28" fill="${c.fur}"/><path d="M52 27 v8 M60 25 v9 M68 27 v8" stroke="${c.st}" stroke-width="3" stroke-linecap="round"/><g class="eye"><ellipse cx="49" cy="52" rx="4.4" ry="5.4" fill="${c.eye}"/><circle cx="50" cy="50" r="1.6" fill="#fff"/></g><g class="eye"><ellipse cx="71" cy="52" rx="4.4" ry="5.4" fill="${c.eye}"/><circle cx="72" cy="50" r="1.6" fill="#fff"/></g><path d="M58 60 h4 l-2 2.4z" fill="#e07f98"/><path d="M56 64 q4 4 4 0 q0 4 4 0" stroke="${k}" stroke-width="1.4" fill="none"/><path d="M40 62 h-12 M40 66 l-11 3 M80 62 h12 M80 66 l11 3" stroke="${k}" stroke-width="1" opacity=".5"/><ellipse cx="42" cy="62" rx="5" ry="3" fill="#f6b8c6" opacity=".55"/><ellipse cx="78" cy="62" rx="5" ry="3" fill="#f6b8c6" opacity=".55"/><ellipse cx="48" cy="116" rx="9" ry="5" fill="${c.fur}" stroke="${c.st}"/><ellipse cx="72" cy="116" rx="9" ry="5" fill="${c.fur}" stroke="${c.st}"/></svg>`}
+const inner=s=>s.replace(/<svg[^>]*>|<\/svg>/g,'');
+/* hero scene */
+let roses='';for(let i=0;i<14;i++){const x=80+rnd(i+9)*500,y=30+rnd(i*5)*360,r=22+rnd(i*3)*30;roses+=`<g opacity="${.35+rnd(i)*.6}" ${i%3?'':'filter="url(#bl)"'}>${rose(x,y,r,['#f4a7b9','#f9c9d4','#e98aa0','#fde4ea'][i%4])}</g>`}
+document.getElementById('scene').innerHTML=`<svg viewBox="0 0 600 420" preserveAspectRatio="xMidYMid slice"><defs><filter id="bl" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="7"/></filter></defs>${roses}<g transform="translate(330 150) scale(2)">${inner(cat(CATS[4]))}</g></svg>${photo('hero','Pink roses with one of our studio cats')}`;
+/* collections */
+const coll=(name,title,cols)=>`<div class="panel coll"><h3>${title}</h3><div class="items" style="grid-template-columns:repeat(${cols},minmax(0,1fr))">${P.map((p,i)=>[p,i]).filter(([p])=>p[0]===name).map(([p,i])=>`<div class="item" id="p${i}"><div class="ph">${bouquet(p[5],p[6],i+1)}${photo(p[7],p[1])}</div><b>${p[1]}</b><small>${p[2]}</small><span class="price">$${p[3].toFixed(2)}</span><a class="btn sm" href="${p[4]}">Add to Cart</a></div>`).join('')}</div></div>`;
+document.getElementById('rowA').innerHTML=coll('Signature','Signature Collection',4)+coll('Tulip','Tulip Collection',3);
+document.getElementById('rowB').innerHTML=coll('Rose','Rose Collection “Rosé Whisper”',6)+coll('Bloom Bucket','Bloom Bucket Collection',2);
+/* instagram tiles */
+const IG=[['mix',7],['rose',6],['tulip',6],['rose',9],['mix',5],['bucket',6]];
+document.getElementById('insta').innerHTML=IG.map((g,i)=>`<a class="ph" href="https://www.instagram.com/furfloral" aria-label="Instagram post ${i+1}">${bouquet(g[0],g[1],i+30)}${photo('insta-'+(i+1),'Instagram post')}</a>`).join('');
 /* sound */
-let ac;
-function meow(p=1){try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();const t=ac.currentTime,o=ac.createOscillator(),f=ac.createBiquadFilter(),g=ac.createGain();o.type='sawtooth';f.type='bandpass';f.Q.value=3;
+let ac;const A=()=>ac=ac||new (window.AudioContext||window.webkitAudioContext)();
+function meow(p=1){try{const c=A(),t=c.currentTime,o=c.createOscillator(),f=c.createBiquadFilter(),g=c.createGain();o.type='sawtooth';f.type='bandpass';f.Q.value=3;
  o.frequency.setValueAtTime(420*p,t);o.frequency.linearRampToValueAtTime(760*p,t+.18);o.frequency.linearRampToValueAtTime(380*p,t+.55);
  f.frequency.setValueAtTime(900*p,t);f.frequency.linearRampToValueAtTime(1800*p,t+.2);f.frequency.linearRampToValueAtTime(700*p,t+.55);
- g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.18,t+.06);g.gain.linearRampToValueAtTime(0,t+.6);
- o.connect(f).connect(g).connect(ac.destination);o.start(t);o.stop(t+.62)}catch(e){}}
-function purrSound(){try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();const t=ac.currentTime,o=ac.createOscillator(),l=ac.createOscillator(),lg=ac.createGain(),g=ac.createGain();o.type='triangle';o.frequency.value=48;l.frequency.value=24;lg.gain.value=.08;l.connect(lg).connect(g.gain);g.gain.setValueAtTime(.08,t);g.gain.linearRampToValueAtTime(0,t+1.1);o.connect(g).connect(ac.destination);o.start(t);l.start(t);o.stop(t+1.1);l.stop(t+1.1)}catch(e){}}
+ g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.18,t+.06);g.gain.linearRampToValueAtTime(0,t+.6);o.connect(f).connect(g).connect(c.destination);o.start(t);o.stop(t+.62)}catch(e){}}
+function purrSound(){try{const c=A(),t=c.currentTime,o=c.createOscillator(),l=c.createOscillator(),lg=c.createGain(),g=c.createGain();o.type='triangle';o.frequency.value=48;l.frequency.value=24;lg.gain.value=.08;l.connect(lg).connect(g.gain);g.gain.setValueAtTime(.08,t);g.gain.linearRampToValueAtTime(0,t+1.1);o.connect(g).connect(c.destination);o.start(t);l.start(t);o.stop(t+1.1);l.stop(t+1.1)}catch(e){}}
 /* cats */
 const row=document.getElementById('catRow');
-row.innerHTML=CATS.map((c,i)=>`<button class="cat" type="button" data-i="${i}" aria-label="Say hello to ${c.n}"><span class="bubble">${c.say}</span><span class="pic">${cat(c)}</span><b>${c.n}</b><small>${c.k}</small></button>`).join('');
-row.addEventListener('click',e=>{const b=e.target.closest('.cat');if(!b)return;const c=CATS[b.dataset.i];
- meow(c.pitch);b.classList.remove('hop','talk','blink');void b.offsetWidth;b.classList.add('hop','talk','blink');clearTimeout(b._t);b._t=setTimeout(()=>b.classList.remove('talk'),2200);burst(e.pageX,e.pageY)});
-/* random blink */
-setInterval(()=>{const all=document.querySelectorAll('.cat');const b=all[Math.floor(Math.random()*all.length)];if(!b)return;b.classList.remove('blink');void b.offsetWidth;b.classList.add('blink')},2600);
-/* cat picks */
+row.innerHTML=CATS.map((c,i)=>`<button class="cat" type="button" data-i="${i}" aria-label="Say hello to ${c.n}"><span class="bubble">${c.say}</span><span class="ph">${cat(c)}${photo('cat-'+c.n.toLowerCase(),c.n)}</span><span class="n">${c.n}</span></button>`).join('');
+row.addEventListener('click',e=>{const b=e.target.closest('.cat');if(!b)return;const c=CATS[b.dataset.i];meow(c.p);
+ row.querySelectorAll('.talk').forEach(x=>x!==b&&x.classList.remove('talk'));
+ b.classList.remove('hop','talk','blink');void b.offsetWidth;b.classList.add('hop','talk','blink');clearTimeout(b._t);b._t=setTimeout(()=>b.classList.remove('talk'),2200);burst(e.pageX,e.pageY)});
+setInterval(()=>{const all=row.querySelectorAll('.cat'),b=all[Math.floor(Math.random()*all.length)];if(!b)return;b.classList.remove('blink');void b.offsetWidth;b.classList.add('blink')},2600);
+/* a cat picks a bouquet */
 const out=document.getElementById('pickOut');
-document.getElementById('pick').addEventListener('click',()=>{
- const c=CATS[Math.floor(Math.random()*CATS.length)],opts=P.map((p,i)=>i).filter(i=>P[i][0]===c.like),i=opts[Math.floor(Math.random()*opts.length)];
- meow(c.pitch);cur='All';renderTabs();renderGrid();out.textContent=`${c.n} picked ${P[i][1]} · $${P[i][3]}`;
- const el=document.getElementById('p'+i);el.classList.add('picked');el.scrollIntoView({behavior:'smooth',block:'center'});setTimeout(()=>el.classList.remove('picked'),4000)});
+document.getElementById('pick').addEventListener('click',()=>{const c=CATS[Math.floor(Math.random()*CATS.length)],o=P.map((p,i)=>i).filter(i=>P[i][0]===c.like),i=o[Math.floor(Math.random()*o.length)];
+ meow(c.p);out.textContent=`${c.n} picked ${P[i][1]} · $${P[i][3]}`;const el=document.getElementById('p'+i);el.classList.add('picked');el.scrollIntoView({behavior:'smooth',block:'center'});setTimeout(()=>el.classList.remove('picked'),4000)});
 /* paw trail */
 const paw=`<svg viewBox="0 0 24 24" fill="currentColor"><ellipse cx="12" cy="15" rx="5" ry="4.2"/><circle cx="6" cy="9" r="2.2"/><circle cx="10" cy="6" r="2.2"/><circle cx="14" cy="6" r="2.2"/><circle cx="18" cy="9" r="2.2"/></svg>`;
 function drop(x,y,r){const d=document.createElement('span');d.className='paw';d.innerHTML=paw;d.style.left=(x-11)+'px';d.style.top=(y-11)+'px';d.style.transform=`rotate(${r}deg)`;document.body.appendChild(d);setTimeout(()=>d.remove(),1700)}
 function burst(x,y){for(let k=0;k<4;k++)setTimeout(()=>drop(x+(k%2?14:-14),y-k*22,-10+k*6),k*120)}
-let trail=false,last=0;
-const pt=document.getElementById('pawToggle');
-pt.addEventListener('click',()=>{trail=!trail;pt.setAttribute('aria-pressed',trail);pt.textContent='Paw-print trail: '+(trail?'on':'off')});
+let trail=false,last=0;const pt=document.getElementById('pawToggle');
+pt.addEventListener('click',()=>{trail=!trail;pt.setAttribute('aria-pressed',trail);pt.textContent='Paw trail: '+(trail?'on':'off')});
 document.addEventListener('pointermove',e=>{if(!trail||e.pointerType==='touch')return;const n=performance.now();if(n-last<140)return;last=n;drop(e.pageX,e.pageY,Math.random()*40-20)});
 document.addEventListener('click',e=>{if(trail&&!e.target.closest('button'))burst(e.pageX,e.pageY)});
-/* buddy */
+/* Mimi in the corner */
 const buddy=document.getElementById('buddy'),purr=document.getElementById('purr');let pets=0;
 try{pets=+localStorage.getItem('ffPets')||0}catch(e){}
 buddy.innerHTML=cat(CATS[4]);
